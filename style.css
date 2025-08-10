@@ -1,0 +1,170 @@
+      body {
+          margin: 0;
+          padding: 0;
+          font-family: Arial, Helvetica, sans-serif;
+          background-color: rgb(241, 239, 239);
+      }
+
+      .container {
+          display: flex;
+          justify-content: space-around;
+          align-items: center;
+          height: 100vh;
+          padding: 0 20px;
+      }
+
+      .left {
+          max-width: 400px;
+      }
+
+      .left h1 {
+          color: #1877f2;
+          font-size: 55px;
+          margin-bottom: 10px;
+      }
+
+      .left p {
+          font-size: 20px;
+      }
+
+      .login-box {
+          background: white;
+          padding: 20px;
+          width: 350px;
+          border-radius: 8px;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+      }
+
+      .login-box input {
+          width: 90%;
+          padding: 14px;
+          margin: 6px 0;
+          border: 1px solid #ddd;
+          border-radius: 6px;
+          font-size: 16px;
+      }
+
+      .login-btn {
+          margin-top: 10px;
+          background-color: #1877f2;
+          color: white;
+          font-size: 18px;
+          font-weight: bold;
+          padding: 14px;
+          border: none;
+          border-radius: 6px;
+          cursor: pointer;
+          width: 100%;
+      }
+
+      .login-btn:hover {
+          background-color: #166fe5;
+      }
+
+      .forgot {
+          text-align: center;
+          margin: 10px 0;
+      }
+
+      .forgot a {
+          text-decoration: none;
+          color: #1877f2;
+          font-size: 14px;
+      }
+
+      .forgot a:hover {
+          text-decoration: underline;
+      }
+
+      .divider {
+          height: 1px;
+          background: #ddd;
+          margin: 15px 0;
+      }
+
+      .create-btn {
+          background-color: #42b72a;
+          color: white;
+          font-size: 16px;
+          padding: 14px;
+          border: none;
+          border-radius: 6px;
+          cursor: pointer;
+          width: 100%;
+      }
+
+      .create-btn:hover {
+          background-color: #36a420;
+      }
+
+      .page-text {
+          text-align: center;
+          font-size: 14px;
+          margin-top: 20px;
+      }
+
+      .page-text a {
+          font-weight: bold;
+          color: black;
+          text-decoration: none;
+      }
+
+      .page-text a:hover {
+          text-decoration: underline;
+      }
+
+
+      .footer {
+          text-align: center;
+          justify-content: center;
+          padding: 20px;
+          background-color: white;
+          color: #737373;
+          font-size: 12px;
+      }
+
+      .footer a {
+          color: #737373;
+          text-decoration: none;
+          margin: 0 5px;
+      }
+
+      .footer a:hover {
+          text-decoration: underline;
+      }
+
+      .plus-btn {
+          display: inline-block;
+          background-color: #f0f2f5;
+          border: 1px solid #ccd0d5;
+          border-radius: 2px;
+          padding: 2px 10px;
+          font-size: 18px;
+          font-weight: bold;
+          color: #4b4f56;
+          text-decoration: none;
+          box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+      }
+
+      .plus-btn:hover {
+          background-color: #e4e6eb;
+      }
+
+      .lang-links {
+          margin-bottom: 10px;
+      }
+
+      .footer-links {
+          margin-bottom: 10px;
+      }
+
+      .lang-links {
+          border-bottom: 1px solid #ddd;
+          padding-bottom: 10px;
+      }
+
+      .footer-links {
+          display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+      }
